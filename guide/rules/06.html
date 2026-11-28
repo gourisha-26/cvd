@@ -1,0 +1,32 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Rule 06: Add text labels and names</title><meta name="description" content="Print colour names or labels where they help, especially on cards and boards.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css"></head><body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<filter id="f-protan" color-interpolation-filters="linearRGB"><feColorMatrix type="matrix" values="0.152286 1.052583 -0.204868 0 0 0.114503 0.786281 0.099216 0 0 -0.003882 -0.048116 1.051998 0 0 0 0 0 1 0"/></filter>
+<filter id="f-deutan" color-interpolation-filters="linearRGB"><feColorMatrix type="matrix" values="0.367322 0.860646 -0.227968 0 0 0.280085 0.672501 0.047413 0 0 -0.011820 0.042940 0.968881 0 0 0 0 0 1 0"/></filter>
+<filter id="f-tritan" color-interpolation-filters="linearRGB"><feColorMatrix type="matrix" values="1.255528 -0.076749 -0.178779 0 0 -0.078411 0.930809 0.147602 0 0 0.004733 0.691367 0.303900 0 0 0 0 0 1 0"/></filter>
+<filter id="f-achro" color-interpolation-filters="linearRGB"><feColorMatrix type="matrix" values="0.2126 0.7152 0.0722 0 0 0.2126 0.7152 0.0722 0 0 0.2126 0.7152 0.0722 0 0 0 0 0 1 0"/></filter>
+</defs></svg>
+<header class="top"><a class="brand" href="../index.html">colour vision deficiency · game design guide</a>
+<nav><a href="../index.html" class="on">guidelines</a><a href="../../" class="">ecosystem</a><a href="../checklist.html" class="">checklist</a></nav>
+<label class="viewas"><span class="eye" aria-hidden="true">◐</span><span class="sr">View as</span>
+<select id="viewas" aria-label="View as">
+<option value="">All colours</option><option value="protan">No red</option><option value="deutan">No green</option><option value="tritan">No blue</option><option value="achro">No colour</option></select></label>
+</header>
+<div id="view"><main class="wrap rule">
+<aside class="side"><a class="back" href="../index.html">← All guidelines</a>
+<p class="lab">ON THIS PAGE</p><nav class="toc"><a href="#rule">The rule</a><a href="#how">How to do it</a><a href="#why">Why it matters</a><a href="#examples">Examples</a><a href="#connected">Connected rules</a><a href="#sources">Sources</a></nav>
+<p class="lab">ALL RULES</p><nav class="all"><a href="01.html" class=""><span class="dot see"></span>01  Never use colour as the only clue</a><a href="02.html" class=""><span class="dot see"></span>02  Give each colour its own shape</a><a href="03.html" class=""><span class="dot see"></span>03  Use shapes and colours together</a><a href="04.html" class=""><span class="dot see"></span>04  Avoid colour pairs that confuse</a><a href="05.html" class=""><span class="dot see"></span>05  Make colours differ in lightness</a><a href="06.html" class="on"><span class="dot say"></span>06  Add text labels and names</a><a href="07.html" class=""><span class="dot say"></span>07  Use position as a clue</a><a href="08.html" class=""><span class="dot say"></span>08  Keep the code the same everywhere</a><a href="09.html" class=""><span class="dot ship"></span>09  Build it in by default</a><a href="10.html" class=""><span class="dot ship"></span>10  Test with simulators and players</a><a href="11.html" class=""><span class="dot ship"></span>11  Tell buyers it is colour blind friendly</a></nav></aside>
+<article><div class="rmeta" id="rule">Rule 06 of 11 <span class="chip say"><svg class="sh" viewBox="0 0 12 12" aria-hidden="true"><path d="M6 1 L11 11 H1 Z"/></svg>SAY IT</span></div>
+<h1>Add text labels and names</h1><p class="lead">Print colour names or labels where they help, especially on cards and boards.</p>
+<div class="rhero say"><img src="../img/hero-06.png" alt=""></div>
+<h2 id="how">How to do it</h2><ol class="steps say"><li><span>1</span>Add the colour name on pieces that matter for winning.</li><li><span>2</span>Keep labels short and easy to read.</li><li><span>3</span>Use the same names everywhere, including the rulebook.</li></ol>
+<h2 id="why">Why it matters</h2><blockquote class="say">Players read tags, colour names and HEX codes instead of trusting colour.<cite>— According to the user interview insights</cite></blockquote>
+<h2 id="examples">Examples</h2><div class="exs"><figure><img src="../img/ex-06-a.png" alt="Among Us shows each player’s name above their character, so you don’t need their colour." loading="lazy"><figcaption><b>In a digital game</b>Among Us shows each player’s name above their character, so you don’t need their colour.</figcaption></figure><figure><img src="../img/ex-06-b.png" alt="Monopoly property cards print the street name as well as the colour band." loading="lazy"><figcaption><b>In a physical game</b>Monopoly property cards print the street name as well as the colour band.</figcaption></figure></div>
+<h2 id="connected">Connected rules</h2><div class="conns"><a class="conn" href="01.html"><span class="chip see"><svg class="sh" viewBox="0 0 12 12" aria-hidden="true"><circle cx="6" cy="6" r="5"/></svg>SEE IT</span><span>01  Never use colour as the only clue</span><b>→</b></a><a class="conn" href="08.html"><span class="chip say"><svg class="sh" viewBox="0 0 12 12" aria-hidden="true"><path d="M6 1 L11 11 H1 Z"/></svg>SAY IT</span><span>08  Keep the code the same everywhere</span><b>→</b></a><a class="conn" href="02.html"><span class="chip see"><svg class="sh" viewBox="0 0 12 12" aria-hidden="true"><circle cx="6" cy="6" r="5"/></svg>SEE IT</span><span>02  Give each colour its own shape</span><b>→</b></a></div>
+<h2 id="sources">Sources</h2><ol class="srcs"><li>User interviews with 5 colour blind adults</li><li>Study of 10 board and card games</li></ol>
+<nav class="pn"><a href="05.html"><span>← Previous</span>05  Make colours differ in lightness</a><a href="07.html" class="nx"><span>Next →</span>07  Use position as a clue</a></nav>
+</article></main>
+<footer class="foot"><span>Colour vision deficiency · game design guide</span><a href="../pdf/colour-blind-game-checklist.pdf" download>Download the checklist (PDF) →</a></footer></div>
+<script src="../app.js"></script></body></html>

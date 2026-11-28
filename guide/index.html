@@ -1,0 +1,63 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Colour blind friendly game design guide</title><meta name="description" content="Colour blind friendly design guidelines for board and card games.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head><body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<filter id="f-protan" color-interpolation-filters="linearRGB"><feColorMatrix type="matrix" values="0.152286 1.052583 -0.204868 0 0 0.114503 0.786281 0.099216 0 0 -0.003882 -0.048116 1.051998 0 0 0 0 0 1 0"/></filter>
+<filter id="f-deutan" color-interpolation-filters="linearRGB"><feColorMatrix type="matrix" values="0.367322 0.860646 -0.227968 0 0 0.280085 0.672501 0.047413 0 0 -0.011820 0.042940 0.968881 0 0 0 0 0 1 0"/></filter>
+<filter id="f-tritan" color-interpolation-filters="linearRGB"><feColorMatrix type="matrix" values="1.255528 -0.076749 -0.178779 0 0 -0.078411 0.930809 0.147602 0 0 0.004733 0.691367 0.303900 0 0 0 0 0 1 0"/></filter>
+<filter id="f-achro" color-interpolation-filters="linearRGB"><feColorMatrix type="matrix" values="0.2126 0.7152 0.0722 0 0 0.2126 0.7152 0.0722 0 0 0.2126 0.7152 0.0722 0 0 0 0 0 1 0"/></filter>
+</defs></svg>
+<header class="top"><a class="brand" href="index.html">colour vision deficiency · game design guide</a>
+<nav><a href="index.html" class="on">guidelines</a><a href="../" class="">ecosystem</a><a href="checklist.html" class="">checklist</a></nav>
+<label class="viewas"><span class="eye" aria-hidden="true">◐</span><span class="sr">View as</span>
+<select id="viewas" aria-label="View as">
+<option value="">All colours</option><option value="protan">No red</option><option value="deutan">No green</option><option value="tritan">No blue</option><option value="achro">No colour</option></select></label>
+</header>
+<div id="view"><main class="wrap">
+<section class="hero"><h1>designing<br>games everyone<br><b>can see.</b></h1>
+<div class="intro"><p>A guide to colour blind friendly board and card games: 11 rules, each with a digital and a physical example.</p>
+<div class="stats"><div><b>5</b><span>user<br>interviews</span></div><div><b>1</b><span>expert<br>interview</span></div><div><b>23</b><span>sources<br>reviewed</span></div><div><b>10</b><span>games<br>studied</span></div></div>
+<div class="statfoot"><span>Every rule is backed by this research</span><a href="../">See the ecosystem →</a></div></div></section>
+<div class="tabs" role="tablist">
+<button class="tab on" data-f="all">▦ All rules <i>11</i></button>
+<button class="tab" data-f="see"><svg class="sh" viewBox="0 0 12 12" aria-hidden="true"><circle cx="6" cy="6" r="5"/></svg> See it <i>5</i></button>
+<button class="tab" data-f="say"><svg class="sh" viewBox="0 0 12 12" aria-hidden="true"><path d="M6 1 L11 11 H1 Z"/></svg> Say it <i>3</i></button>
+<button class="tab" data-f="ship"><svg class="sh" viewBox="0 0 12 12" aria-hidden="true"><rect x="1.5" y="1.5" width="9" height="9" rx="1.5"/></svg> Ship it <i>3</i></button>
+<span class="showing" id="showing">Showing all 11 rules</span></div>
+<section class="grid" id="grid"><a class="card" data-g="see" href="rules/01.html">
+<div class="ctext"><div class="meta"><span class="num">01</span><span class="chip see"><svg class="sh" viewBox="0 0 12 12" aria-hidden="true"><circle cx="6" cy="6" r="5"/></svg>SEE IT</span></div>
+<h3>Never use colour as the only clue</h3><p>Show every colour meaning in a second way too, so no one has to guess.</p><span class="open see">Open rule →</span></div>
+<div class="cart see"><img src="img/hero-01.png" alt="" loading="lazy"></div></a><a class="card" data-g="see" href="rules/02.html">
+<div class="ctext"><div class="meta"><span class="num">02</span><span class="chip see"><svg class="sh" viewBox="0 0 12 12" aria-hidden="true"><circle cx="6" cy="6" r="5"/></svg>SEE IT</span></div>
+<h3>Give each colour its own shape</h3><p>Pair every colour with one simple shape and keep it the same everywhere.</p><span class="open see">Open rule →</span></div>
+<div class="cart see"><img src="img/hero-02.png" alt="" loading="lazy"></div></a><a class="card" data-g="see" href="rules/03.html">
+<div class="ctext"><div class="meta"><span class="num">03</span><span class="chip see"><svg class="sh" viewBox="0 0 12 12" aria-hidden="true"><circle cx="6" cy="6" r="5"/></svg>SEE IT</span></div>
+<h3>Use shapes and colours together</h3><p>Pieces should still be easy to tell apart in black and white.</p><span class="open see">Open rule →</span></div>
+<div class="cart see"><img src="img/hero-03.png" alt="" loading="lazy"></div></a><a class="card" data-g="see" href="rules/04.html">
+<div class="ctext"><div class="meta"><span class="num">04</span><span class="chip see"><svg class="sh" viewBox="0 0 12 12" aria-hidden="true"><circle cx="6" cy="6" r="5"/></svg>SEE IT</span></div>
+<h3>Avoid colour pairs that confuse</h3><p>Keep red away from green, blue from purple, and close shades apart.</p><span class="open see">Open rule →</span></div>
+<div class="cart see"><img src="img/hero-04.png" alt="" loading="lazy"></div></a><a class="card" data-g="see" href="rules/05.html">
+<div class="ctext"><div class="meta"><span class="num">05</span><span class="chip see"><svg class="sh" viewBox="0 0 12 12" aria-hidden="true"><circle cx="6" cy="6" r="5"/></svg>SEE IT</span></div>
+<h3>Make colours differ in lightness</h3><p>Pick light, medium and dark colours that stay clear in greyscale.</p><span class="open see">Open rule →</span></div>
+<div class="cart see"><img src="img/hero-05.png" alt="" loading="lazy"></div></a><a class="card" data-g="say" href="rules/06.html">
+<div class="ctext"><div class="meta"><span class="num">06</span><span class="chip say"><svg class="sh" viewBox="0 0 12 12" aria-hidden="true"><path d="M6 1 L11 11 H1 Z"/></svg>SAY IT</span></div>
+<h3>Add text labels and names</h3><p>Print colour names or labels wherever colour carries meaning.</p><span class="open say">Open rule →</span></div>
+<div class="cart say"><img src="img/hero-06.png" alt="" loading="lazy"></div></a><a class="card" data-g="say" href="rules/07.html">
+<div class="ctext"><div class="meta"><span class="num">07</span><span class="chip say"><svg class="sh" viewBox="0 0 12 12" aria-hidden="true"><path d="M6 1 L11 11 H1 Z"/></svg>SAY IT</span></div>
+<h3>Use position as a clue</h3><p>Give fixed places a meaning, so position works as a clue.</p><span class="open say">Open rule →</span></div>
+<div class="cart say"><img src="img/hero-07.png" alt="" loading="lazy"></div></a><a class="card" data-g="say" href="rules/08.html">
+<div class="ctext"><div class="meta"><span class="num">08</span><span class="chip say"><svg class="sh" viewBox="0 0 12 12" aria-hidden="true"><path d="M6 1 L11 11 H1 Z"/></svg>SAY IT</span></div>
+<h3>Keep the code the same everywhere</h3><p>One symbol means one thing on the board, cards and rulebook.</p><span class="open say">Open rule →</span></div>
+<div class="cart say"><img src="img/hero-08.png" alt="" loading="lazy"></div></a><a class="card" data-g="ship" href="rules/09.html">
+<div class="ctext"><div class="meta"><span class="num">09</span><span class="chip ship"><svg class="sh" viewBox="0 0 12 12" aria-hidden="true"><rect x="1.5" y="1.5" width="9" height="9" rx="1.5"/></svg>SHIP IT</span></div>
+<h3>Build it in by default</h3><p>Make the normal edition work for everyone, not a hidden mode.</p><span class="open ship">Open rule →</span></div>
+<div class="cart ship"><img src="img/hero-09.png" alt="" loading="lazy"></div></a><a class="card" data-g="ship" href="rules/10.html">
+<div class="ctext"><div class="meta"><span class="num">10</span><span class="chip ship"><svg class="sh" viewBox="0 0 12 12" aria-hidden="true"><rect x="1.5" y="1.5" width="9" height="9" rx="1.5"/></svg>SHIP IT</span></div>
+<h3>Test with simulators and players</h3><p>Check on screen, in print and at the table with real players.</p><span class="open ship">Open rule →</span></div>
+<div class="cart ship"><img src="img/hero-10.png" alt="" loading="lazy"></div></a><a class="card" data-g="ship" href="rules/11.html">
+<div class="ctext"><div class="meta"><span class="num">11</span><span class="chip ship"><svg class="sh" viewBox="0 0 12 12" aria-hidden="true"><rect x="1.5" y="1.5" width="9" height="9" rx="1.5"/></svg>SHIP IT</span></div>
+<h3>Tell buyers it is colour blind friendly</h3><p>Show buyers it is colour blind friendly before they buy.</p><span class="open ship">Open rule →</span></div>
+<div class="cart ship"><img src="img/hero-11.png" alt="" loading="lazy"></div></a></section></main>
+<footer class="foot"><span>Colour vision deficiency · game design guide</span><a href="pdf/colour-blind-game-checklist.pdf" download>Download the checklist (PDF) →</a></footer></div>
+<script src="app.js"></script></body></html>

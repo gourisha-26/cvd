@@ -1,0 +1,32 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Rule 04: Avoid colour pairs that confuse</title><meta name="description" content="Don’t put red with green, blue with purple, or two similar shades side by side.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css"></head><body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<filter id="f-protan" color-interpolation-filters="linearRGB"><feColorMatrix type="matrix" values="0.152286 1.052583 -0.204868 0 0 0.114503 0.786281 0.099216 0 0 -0.003882 -0.048116 1.051998 0 0 0 0 0 1 0"/></filter>
+<filter id="f-deutan" color-interpolation-filters="linearRGB"><feColorMatrix type="matrix" values="0.367322 0.860646 -0.227968 0 0 0.280085 0.672501 0.047413 0 0 -0.011820 0.042940 0.968881 0 0 0 0 0 1 0"/></filter>
+<filter id="f-tritan" color-interpolation-filters="linearRGB"><feColorMatrix type="matrix" values="1.255528 -0.076749 -0.178779 0 0 -0.078411 0.930809 0.147602 0 0 0.004733 0.691367 0.303900 0 0 0 0 0 1 0"/></filter>
+<filter id="f-achro" color-interpolation-filters="linearRGB"><feColorMatrix type="matrix" values="0.2126 0.7152 0.0722 0 0 0.2126 0.7152 0.0722 0 0 0.2126 0.7152 0.0722 0 0 0 0 0 1 0"/></filter>
+</defs></svg>
+<header class="top"><a class="brand" href="../index.html">colour vision deficiency · game design guide</a>
+<nav><a href="../index.html" class="on">guidelines</a><a href="../../" class="">ecosystem</a><a href="../checklist.html" class="">checklist</a></nav>
+<label class="viewas"><span class="eye" aria-hidden="true">◐</span><span class="sr">View as</span>
+<select id="viewas" aria-label="View as">
+<option value="">All colours</option><option value="protan">No red</option><option value="deutan">No green</option><option value="tritan">No blue</option><option value="achro">No colour</option></select></label>
+</header>
+<div id="view"><main class="wrap rule">
+<aside class="side"><a class="back" href="../index.html">← All guidelines</a>
+<p class="lab">ON THIS PAGE</p><nav class="toc"><a href="#rule">The rule</a><a href="#how">How to do it</a><a href="#why">Why it matters</a><a href="#examples">Examples</a><a href="#connected">Connected rules</a><a href="#sources">Sources</a></nav>
+<p class="lab">ALL RULES</p><nav class="all"><a href="01.html" class=""><span class="dot see"></span>01  Never use colour as the only clue</a><a href="02.html" class=""><span class="dot see"></span>02  Give each colour its own shape</a><a href="03.html" class=""><span class="dot see"></span>03  Use shapes and colours together</a><a href="04.html" class="on"><span class="dot see"></span>04  Avoid colour pairs that confuse</a><a href="05.html" class=""><span class="dot see"></span>05  Make colours differ in lightness</a><a href="06.html" class=""><span class="dot say"></span>06  Add text labels and names</a><a href="07.html" class=""><span class="dot say"></span>07  Use position as a clue</a><a href="08.html" class=""><span class="dot say"></span>08  Keep the code the same everywhere</a><a href="09.html" class=""><span class="dot ship"></span>09  Build it in by default</a><a href="10.html" class=""><span class="dot ship"></span>10  Test with simulators and players</a><a href="11.html" class=""><span class="dot ship"></span>11  Tell buyers it is colour blind friendly</a></nav></aside>
+<article><div class="rmeta" id="rule">Rule 04 of 11 <span class="chip see"><svg class="sh" viewBox="0 0 12 12" aria-hidden="true"><circle cx="6" cy="6" r="5"/></svg>SEE IT</span></div>
+<h1>Avoid colour pairs that confuse</h1><p class="lead">Don’t put red with green, blue with purple, or two similar shades side by side.</p>
+<div class="rhero see"><img src="../img/hero-04.png" alt=""></div>
+<h2 id="how">How to do it</h2><ol class="steps see"><li><span>1</span>Avoid red-green and blue-purple for things players must tell apart.</li><li><span>2</span>Avoid two shades of the same colour, like two reds.</li><li><span>3</span>If you must use them, add a shape or a label.</li></ol>
+<h2 id="why">Why it matters</h2><blockquote class="see">Red and green, blue and purple, yellow and neon green, and similar reds were the hardest pairs.<cite>— According to the user interview insights</cite></blockquote>
+<h2 id="examples">Examples</h2><div class="exs"><figure><img src="../img/ex-04-a.png" alt="Wordle’s high contrast mode swaps green and yellow for orange and blue." loading="lazy"><figcaption><b>In a digital game</b>Wordle’s high contrast mode swaps green and yellow for orange and blue.</figcaption></figure><figure><img src="../img/ex-04-b.png" alt="Ludo is the problem example: red and green pawns are hard to tell apart." loading="lazy"><figcaption><b>In a physical game</b>Ludo is the problem example: red and green pawns are hard to tell apart.</figcaption></figure></div>
+<h2 id="connected">Connected rules</h2><div class="conns"><a class="conn" href="05.html"><span class="chip see"><svg class="sh" viewBox="0 0 12 12" aria-hidden="true"><circle cx="6" cy="6" r="5"/></svg>SEE IT</span><span>05  Make colours differ in lightness</span><b>→</b></a><a class="conn" href="02.html"><span class="chip see"><svg class="sh" viewBox="0 0 12 12" aria-hidden="true"><circle cx="6" cy="6" r="5"/></svg>SEE IT</span><span>02  Give each colour its own shape</span><b>→</b></a><a class="conn" href="10.html"><span class="chip ship"><svg class="sh" viewBox="0 0 12 12" aria-hidden="true"><rect x="1.5" y="1.5" width="9" height="9" rx="1.5"/></svg>SHIP IT</span><span>10  Test with simulators and players</span><b>→</b></a></div>
+<h2 id="sources">Sources</h2><ol class="srcs"><li>User interviews with 5 colour blind adults</li><li>Expert interview with a neurologist</li></ol>
+<nav class="pn"><a href="03.html"><span>← Previous</span>03  Use shapes and colours together</a><a href="05.html" class="nx"><span>Next →</span>05  Make colours differ in lightness</a></nav>
+</article></main>
+<footer class="foot"><span>Colour vision deficiency · game design guide</span><a href="../pdf/colour-blind-game-checklist.pdf" download>Download the checklist (PDF) →</a></footer></div>
+<script src="../app.js"></script></body></html>
