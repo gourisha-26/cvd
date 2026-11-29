@@ -12,7 +12,8 @@
     document.documentElement.setAttribute('data-view', v || 'all');
   }
   if (sel) {
-    var saved = store.get('cvd-view') || '';
+    var q = new URLSearchParams(location.search).get('view');
+    var saved = (q !== null ? q : store.get('cvd-view')) || '';
     sel.value = saved; applyView(saved);
     sel.addEventListener('change', function () { store.set('cvd-view', sel.value); applyView(sel.value); });
   }
