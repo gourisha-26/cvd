@@ -92,3 +92,10 @@ cite{display:block;font-size:14px;font-style:normal;color:var(--mut);margin-top:
 .stats{grid-template-columns:repeat(2,1fr);gap:12px}.pn{grid-template-columns:1fr}.showing{margin-left:0;width:100%}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 article{max-width:780px}.cmain{max-width:820px}
+
+/* stronger contrast in simulated views */
+html[data-view=achro] .chip,html[data-view=achro] .open,html[data-view=achro] .crh a{color:#000!important;font-weight:700}
+html[data-view=achro] .chip .sh{fill:#000!important}
+html[data-view=achro] .chip{background:#fff!important;border:1.5px solid #000}
+html[data-view=achro] .card p,html[data-view=achro] .lead,html[data-view=achro] .num{color:#2a2a2a}
+html[data-view=achro] .cart img,html[data-view=achro] .rhero img{filter:contrast(1.25)}

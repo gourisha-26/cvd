@@ -8,7 +8,7 @@
   var sel = document.getElementById('viewas');
   var view = document.getElementById('view');
   function applyView(v) {
-    view.style.filter = v ? 'url(#f-' + v + ')' : '';
+    view.style.filter = v ? ('url(#f-' + v + ')' + (v === 'achro' ? ' contrast(1.35)' : ' contrast(1.12)')) : '';
     document.documentElement.setAttribute('data-view', v || 'all');
   }
   if (sel) {
